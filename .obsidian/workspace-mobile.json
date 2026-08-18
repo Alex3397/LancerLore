@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Abya Yala/A civilização.md",
+                "file": "Abya Yala/Ares inebriantes.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "A civilização"
+              "title": "Ares inebriantes"
             }
           }
         ]
@@ -37,10 +37,12 @@
           "type": "file-explorer",
           "state": {
             "sortOrder": "alphabetical",
-            "autoReveal": false
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
           },
           "icon": "lucide-folder-closed",
-          "title": "Files"
+          "title": "Explorador de arquivos"
         }
       },
       {
@@ -98,7 +100,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Cronologia Detalhada.md",
+            "file": "Abya Yala/Ares inebriantes.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -108,7 +110,7 @@
             "unlinkedCollapsed": true
           },
           "icon": "links-coming-in",
-          "title": "Backlinks"
+          "title": "Links inversos"
         }
       },
       {
@@ -117,12 +119,12 @@
         "state": {
           "type": "outgoing-link",
           "state": {
-            "file": "Cronologia Detalhada.md",
+            "file": "Abya Yala/Ares inebriantes.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           },
           "icon": "links-going-out",
-          "title": "Outgoing links"
+          "title": "Links de saída"
         }
       },
       {
@@ -131,13 +133,13 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "Cronologia Detalhada.md",
+            "file": "Abya Yala/Ares inebriantes.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
           },
           "icon": "lucide-list",
-          "title": "Outline"
+          "title": "Sumário"
         }
       },
       {
@@ -155,19 +157,28 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": true,
-      "graph:Open graph view": true,
-      "canvas:Create new canvas": true,
-      "daily-notes:Open today's daily note": true,
-      "templates:Insert template": true,
-      "command-palette:Open command palette": true,
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": true
     }
   },
-  "active": "0f26db54d2a7bb30",
+  "active": "9b04b04c6fa94693",
   "lastOpenFiles": [
-    "Cronologia Detalhada.md",
     "Abya Yala/A civilização.md",
+    "Abya Yala/Ares inebriantes.md",
+    "Imagens/Rest.jpg",
+    "Imagens/Blackbeard.png",
+    "Imagens/Bicameral Genghis.jpg",
+    "Imagens/Battle.jpg",
+    "Imagens/Armored Core.jpeg",
+    "Imagens/Anubis.jpeg",
+    "Imagens/Ahab.jpeg",
+    "Cronologia Detalhada.md",
     "Abya Yala",
     "A União/Relações Externas/Tokugawa/Arbeiterstimme 1436.md",
     "A União/Ideologia/Princípios Perdidos.md",
@@ -175,13 +186,6 @@
     "Imagens/Bullfrog.jpg",
     "Imagens/Caliban.jpeg",
     "Imagens/Cover.jpg",
-    "Imagens/Boarding skirmish.jpg",
-    "Imagens/Blackbeard.png",
-    "Imagens/Bicameral Genghis.jpg",
-    "Imagens/Battle.jpg",
-    "Imagens/Armored Core.jpeg",
-    "Imagens/Anubis.jpeg",
-    "Imagens/Ahab.jpeg",
     "/Imagens",
     "/Cronologia Detalhada.md",
     "/A União/Ideologia/Princípios Perdidos.md",

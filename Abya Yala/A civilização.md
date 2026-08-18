@@ -10,17 +10,31 @@ __“A terra onde as sementes antigas cantam”__
 - **Afiliado atual**: Autônomo
 - **Status militar**: Segurança Ativa: **A Voz da Terra Que Canta** – Proteção contra ***Piratas independentes***
 - **Nota estratégica**: Berço de tecnologias de bio integração cibernética, climatização planetária, órfãos da humanidade.
-- **Tecnología a em desenvolvimento**: Manipulação espaço-temporal.
+- **Tecnología em desenvolvimento**: Manipulação espaço-temporal.
 
 ---
 
 ### 🧬 **Fundação História**
 
-Abya Yala foi um refúgio dos sobreviventes de uma terra moribunda, antes da queda da humanidade, há mais de 7527 anos, os trabalhadores da estação espacial de TAU-7 conseguiram, movidos pela vontade inquebrantável de libertar-se da exploração das mega corporações e pelo temor crescente pela vida de suas famílias, com a escalada da crise que viria a ser a causadora de toda diáspora intergaláctica por todo o universo, invitaran uma rebelião dentro da estação espacial, resgataram seus familiares e junto com todos os aliados expandiram a frente revolucionária, assim como estavam fazendo na terra, para outras estações espaciais com o objetivo de chegar libertar todos da opressão que buscava sufocar a humanidade, até mesmo, em seu berço.
+Abya Yala foi um refúgio dos sobreviventes de uma terra moribunda, antes da queda da humanidade, há mais de 23547 anos, os trabalhadores da estação espacial de TAU-7 conseguiram, movidos pela vontade inquebrantável de libertar-se da exploração das mega corporações e pelo temor crescente pela vida de suas famílias, com a escalada da crise que viria a ser a causadora de toda diáspora intergaláctica por todo o universo, incitaram uma rebelião dentro da estação espacial, resgataram seus familiares e junto com todos os aliados expandiram a frente revolucionária, assim como estavam fazendo na terra, para outras estações espaciais com o objetivo de libertar a humanidade da opressão que ameaçava a todos sufocar.
 
-Infelizmente antes da frente revolucionária intergaláctica chegar à terra, todas as comunicações, todo sinal de vida tinha sumido, o que era o berço da humanidade havia se tornado um mar de toxinas e radiação, o pálido ponto azul se tornou estéril. Como não havia ainda uma forma de reverter os danos causados os sobreviventes da destruição da humanidade reunidos numa coalizão tornados refugiados climáticos.
+Infelizmente antes da frente revolucionária intergaláctica chegasse à terra, todas as comunicações e todo sinal de vida tinha sumido, o que era o berço da humanidade havia se tornado um mar de toxinas e radiação e o pálido ponto azul havia se tornado estéril. Como não havia ainda uma forma de reverter os danos causados os sobreviventes da destruição da humanidade reunidos numa coalizão se tornaram refugiados climáticos.
 
-Por volta de 300 anos de passar na busca por um novo lar, muitos planetas foram analisados, a esmagadora maioria apenas suportava vida microbiana, seria necessário milênios de terraformação para fazer esses planetas de tornarem propícios à vida multicelular, o processo foi iniciado em alguns deles, nos planetas mais promissores, usando o mais simples maquinário de terraformação da estações espaciais nas redondezas para acelerar os processos geológicos necessários para tornar os planetas habitáveis, como plantar uma semente e esperar que tudo de certo sem estar lá para cuidar, raramente traz resultados mas se apenas um der certo já é mais que o suficiente. Após analisar milhares de planetas encontraram Abya Yala, um planeta onde já havia vida com mega fauna e vegetação, o maquinário de terraformação mais complexo foi utilizado para ajustar a atmosfera para tornar a camada de ar mais próxima do solo mais respirável, buscando sempre manter a biosfera do mundo saudável e o povo verdadeiramente livre.
+Cerca de 300 anos se passaram na busca por um novo lar, a esmagadora maioria dos planetas apenas suportava vida microbiana, seriam necessário milênios de terraformação para fazer com que esses planetas se tornarem propícios à uma forma de vida mais complexa que algum aglomerado de células, nos planetas mais promissores catalisadores para o avanço biológico foram dispersados na atmosfera, usando o mais simples maquinário de terraformação da estações espaciais nas redondezas para acelerar os processos geológicos necessários para tornar os planetas habitáveis, plantando uma semente para que futuramente pudessem voltar ese reestabelecer.
+
+No ano 437 DT, Abya Yala, um planeta onde já havia vida com mega fauna e flora, os órfãos da Terra iniciam as operações necessárias para se habitar seu novo lar. Como não havia forma de mudar a atmosfera para tornar o planeta habitável aos seres humanos sem que a fauna e flora fossem afetados a humanidade teve que se adaptar ao seu novo mundo. 
+
+Abya Yala tem uma força gravitacional superficial equivalente à 2.4G, devido ao tamanho da camada atmosférica e à gravidade elevada a pressão atmosférica a nível do solo é por volta de 3.9 ATM. O programa de engenharia genética foi reabilitado relutantemente pela maioria da tripulação, era de amplo conhecimento os procedimentos e resultados de tais programas de adaptação humana à ambientes extremos, algumas revoltas tiveram que ser sufocadas.
+
+Ao contrário do procedimento realizado na produção de seres humanos extremófilos empregados em serviços de limpeza em ambientes radioativos, extrações de gases mineralizados e reparos de estações solares, a manipulação foi mais sútil, permitindo a coexistência de pais e filhos no mesmo ambiente. Conforme candidatos a parentes eram se inscreviam para gravidez seus gametas eram extraídos, manipulados pulados para replicarem células com mais capacidade de resistência às pressões que seriam exercidas em seu corpo conforme às forças fossem aumentando após todos os genitores da geração passada já estivessem mortos, fortalecendo de forma gradual os ossos, músculos, tendões e células para se adaptarem às novas condições da nave. 
+
+Plantas e animais da nave também tiveram seu material genético alterado para acompanhar as adaptações e manter a tripulação alimentada, equipamentos também tiveram que ser remodelados.
+
+, foram necessárias 23 gerações para que se atingisse os critérios mínimos necessários para sobreviver no nível do solo, as 
+
+
+
+
 
 ---
 
