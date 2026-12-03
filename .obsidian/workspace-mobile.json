@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "fb69722be31ec661",
+        "id": "a91765216a2141c2",
         "type": "tabs",
         "children": [
           {
-            "id": "0f26db54d2a7bb30",
+            "id": "3f9f4aff08452736",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Abya Yala/Ares inebriantes.md",
-                "mode": "source",
-                "source": true
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Ares inebriantes"
+              "title": "Nova aba"
             }
           }
         ]
@@ -100,7 +96,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Abya Yala/Ares inebriantes.md",
+            "file": "Abya Yala/A civilização.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -119,7 +115,7 @@
         "state": {
           "type": "outgoing-link",
           "state": {
-            "file": "Abya Yala/Ares inebriantes.md",
+            "file": "Abya Yala/A civilização.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           },
@@ -133,7 +129,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "Abya Yala/Ares inebriantes.md",
+            "file": "Abya Yala/A civilização.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -167,9 +163,13 @@
       "obsidian-git:Open Git source control": true
     }
   },
-  "active": "9b04b04c6fa94693",
+  "active": "3f9f4aff08452736",
   "lastOpenFiles": [
+    "NPCs/Sem título.md",
+    "NPCs/ficha-lev-davidovich-bronstein (1).json",
     "Abya Yala/A civilização.md",
+    "NPCs",
+    "Personagens",
     "Abya Yala/Ares inebriantes.md",
     "Imagens/Rest.jpg",
     "Imagens/Blackbeard.png",
