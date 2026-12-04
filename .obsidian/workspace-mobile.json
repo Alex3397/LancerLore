@@ -11,12 +11,10 @@
             "id": "3995e67149e5d1e8",
             "type": "leaf",
             "state": {
-              "type": "json-editor-view",
-              "state": {
-                "file": "Personagens/ficha-thrain-forja-eterea.json"
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "ficha-thrain-forja-eterea"
+              "title": "Nova aba"
             }
           }
         ]
@@ -167,6 +165,8 @@
   },
   "active": "3995e67149e5d1e8",
   "lastOpenFiles": [
+    "Personagens/ficha-thrain-forja-eterea.json",
+    "Personagens/ficha-briar-folha-rubra.json",
     "Personagens/ficha-briar-folha-rubra.json",
     "Sem título.md",
     "Personagens/ficha-thrain-forja-eterea.json",
@@ -196,7 +196,6 @@
     "/A União/Ideologia/Princípios Perdidos.md",
     "/A União/Ideologia/Os pilares utópicos.md",
     "/A União/Ideologia",
-    "/A União",
     "A União/Ideologia/Os pilares utópicos.md",
     "A União/Departamentos/A Burocracia.md",
     "/A União/Ideologia/Dados Redigidos.md"
