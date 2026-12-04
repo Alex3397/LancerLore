@@ -7,15 +7,15 @@
     "subclasse": "Ferreiro"
   },
   "atributos": {
-    "fisico": "6",
-    "mente": "4",
-    "emocao": "4"
+    "fisico": "2",
+    "mente": "2",
+    "emocao": "2"
   },
   "pericias": {
     "acrobacia": "2",
     "animais": "2",
     "aptidao": "2",
-    "atletismo": "6",
+    "atletismo": "2",
     "bruxaria": "2",
     "carisma": "2",
     "crime": "2",
@@ -25,26 +25,26 @@
     "inspecionar": "2",
     "intimidar": "2",
     "intuicao": "2",
-    "luta": "6",
+    "luta": "2",
     "medicina": "2",
-    "metalurgia": "6",
+    "metalurgia": "2",
     "percepcao": "2",
     "pontaria": "2",
     "sobrevivencia": "2",
-    "vigor": "4"
+    "vigor": "2"
   },
   "recursos": {
-    "vida-atual": "16",
-    "vida-maxima": "16",
-    "determinacao-atual": "14",
-    "determinacao-maxima": "14",
+    "vida-atual": "0",
+    "vida-maxima": "0",
+    "determinacao-atual": "0",
+    "determinacao-maxima": "0",
     "defesa": "5"
   },
   "dataLados": {
     "acrobacia": 2,
     "animais": 2,
     "aptidao": 2,
-    "atletismo": 6,
+    "atletismo": 2,
     "bruxaria": 2,
     "carisma": 2,
     "crime": 2,
@@ -54,16 +54,16 @@
     "inspecionar": 2,
     "intimidar": 2,
     "intuicao": 2,
-    "luta": 6,
+    "luta": 2,
     "medicina": 2,
-    "metalurgia": 6,
+    "metalurgia": 2,
     "percepcao": 2,
     "pontaria": 2,
     "sobrevivencia": 2,
-    "vigor": 4,
-    "fisico": 6,
-    "mente": 4,
-    "emocao": 4
+    "vigor": 2,
+    "fisico": 2,
+    "mente": 2,
+    "emocao": 2
   },
   "habilidades": [
     {
