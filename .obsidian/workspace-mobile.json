@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a91765216a2141c2",
+        "id": "a13cfef49ebcc5e9",
         "type": "tabs",
         "children": [
           {
-            "id": "3f9f4aff08452736",
+            "id": "0508e6a60663dc11",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -55,7 +55,7 @@
             "sortOrder": "alphabetical"
           },
           "icon": "lucide-search",
-          "title": "Search"
+          "title": "Procurar"
         }
       },
       {
@@ -163,10 +163,11 @@
       "obsidian-git:Open Git source control": true
     }
   },
-  "active": "3f9f4aff08452736",
+  "active": "0508e6a60663dc11",
   "lastOpenFiles": [
-    "Personagens/ficha-briar-folha-rubra.json",
+    "Sem título.md",
     "Personagens/ficha-thrain-forja-eterea.json",
+    "Personagens/ficha-briar-folha-rubra.json",
     "NPCs/Sem título.md",
     "NPCs/ficha-lev-davidovich-bronstein.json",
     "Abya Yala/A civilização.md",
@@ -196,7 +197,6 @@
     "/A União",
     "A União/Ideologia/Os pilares utópicos.md",
     "A União/Departamentos/A Burocracia.md",
-    "/A União/Ideologia/Dados Redigidos.md",
-    "Imagens"
+    "/A União/Ideologia/Dados Redigidos.md"
   ]
 }

@@ -68,22 +68,22 @@
   "habilidades": [
     {
       "nome": "Golpe de Bigorna",
-      "custo": "",
+      "custo": "2",
       "descricao": "Você desfere um ataque pesado com duas mãos. Se acertar, o alvo sofre dano extra e precisa passar em um teste de Físico para não ser derrubado."
     },
     {
       "nome": "Pele Calejada",
-      "custo": "",
+      "custo": "passiva",
       "descricao": "Anos trabalhando perto de fornalhas e recebendo impactos endureceram seu corpo. Você reduz em 1 ponto todo dano físico sofrido."
     },
     {
       "nome": "Reparo Rápido",
-      "custo": "",
+      "custo": "passiva",
       "descricao": "Durante um descanso curto, você usa suas ferramentas para afiar armas ou reforçar a armadura de um aliado, concedendo bônus no próximo combate."
     },
     {
       "nome": "Postura Inabalável",
-      "custo": "",
+      "custo": "passiva",
       "descricao": "Você cruza os braços e firma os pés no chão, ganhando vantagem para resistir a empurrões, agarrões e efeitos de intimidação até o início do seu próximo turno."
     }
   ],
