@@ -33,7 +33,7 @@
           "type": "file-explorer",
           "state": {
             "sortOrder": "alphabetical",
-            "autoReveal": false,
+            "autoReveal": true,
             "showSearch": false,
             "searchQuery": ""
           },
@@ -163,10 +163,11 @@
       "obsidian-git:Open Git source control": true
     }
   },
-  "active": "3f9f4aff08452736",
+  "active": "dc817d92612e6c11",
   "lastOpenFiles": [
+    "Personagens/ficha-thrain-forja-eterea.json",
     "NPCs/Sem título.md",
-    "NPCs/ficha-lev-davidovich-bronstein (1).json",
+    "NPCs/ficha-lev-davidovich-bronstein.json",
     "Abya Yala/A civilização.md",
     "NPCs",
     "Personagens",
