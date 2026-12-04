@@ -11,10 +11,12 @@
             "id": "3995e67149e5d1e8",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "json-editor-view",
+              "state": {
+                "file": "Personagens/ficha-briar-folha-rubra.json"
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "ficha-briar-folha-rubra"
             }
           }
         ]
