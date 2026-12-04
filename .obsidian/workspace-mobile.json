@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a13cfef49ebcc5e9",
+        "id": "6f2d36ea5a410893",
         "type": "tabs",
         "children": [
           {
-            "id": "0508e6a60663dc11",
+            "id": "3995e67149e5d1e8",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -163,11 +163,11 @@
       "obsidian-git:Open Git source control": true
     }
   },
-  "active": "0508e6a60663dc11",
+  "active": "3995e67149e5d1e8",
   "lastOpenFiles": [
+    "Personagens/ficha-briar-folha-rubra.json",
     "Sem título.md",
     "Personagens/ficha-thrain-forja-eterea.json",
-    "Personagens/ficha-briar-folha-rubra.json",
     "NPCs/Sem título.md",
     "NPCs/ficha-lev-davidovich-bronstein.json",
     "Abya Yala/A civilização.md",
